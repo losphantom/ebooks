@@ -12,6 +12,18 @@ var PROXY_RESULT = PROXY + "; " + DIRECT;
 
 // ---------- 需要走代理的域名规则（支持 * 和 ? 通配） ----------
 var proxyPatterns = [
+    "cvws.icloud-content.com",
+    "cvws.icloud-content.com.cn",
+    "cws.icloud-content.com.cn",
+    "files.icloud.com",
+    "files.icloud.com.cn",
+    "gateway.icloud.com",
+    "gateway.icloud.com.cn",
+    "icloud.com",
+    "icq.icloud.com",
+    "share.icloud.com",
+    "www.icloud.com",
+    "www.icloud.com.cn",
     "aliyun*.*",
     "alipan*.*",
     "*.aliyun*.*",

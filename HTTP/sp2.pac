@@ -3,7 +3,7 @@
 // ==========================================
 var PROXY_PATTERNS = [
   "*.quark.*",
-  "*.icloud.*",
+  "*.icloud*.*",
   "icloud.*",
   "gigafiles.apple.com"
   // 示例：按需取消注释或新增

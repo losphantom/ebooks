@@ -14,7 +14,7 @@ var PROXY_RESULT = PROXY + "; " + DIRECT;
 var proxyPatterns = [
     "gigafiles.apple.com",
     "*.quark.*",      // 如 pan.quark.cn、a.b.quark.com
-    "*.icloud.*",     // 如 www.icloud.com、p01.icloud.com.cn
+    "*.icloud*.*",     // 如 www.icloud.com、p01.icloud.com.cn
     "icloud.*"        // 如 icloud.com、icloud.com.cn
 ];
 

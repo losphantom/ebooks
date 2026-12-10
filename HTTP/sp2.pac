@@ -4,7 +4,8 @@
 var PROXY_PATTERNS = [
   "*.quark.*",
   "*.icloud.*",
-  "icloud.*"
+  "icloud.*",
+  "gigafiles.apple.com"
   // 示例：按需取消注释或新增
   // "*.openai.com",
   // "huggingface.co"
@@ -15,7 +16,7 @@ var DIRECT_PATTERNS = [
   // "local.example.com"
 ];
 
-var PROXY_SERVER = "SOCKS5 127.0.0.1:7890; PROXY 127.0.0.1:7890; DIRECT";
+var PROXY_SERVER = "SOCKS5 127.0.0.1:1080; DIRECT";
 var DIRECT_CONN = "DIRECT";
 
 // ==========================================

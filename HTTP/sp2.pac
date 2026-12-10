@@ -1,5 +1,5 @@
 // PAC 文件：匹配 *.quark.*、*.icloud.*、icloud.* 走代理，其余直连
-var PROXY_SERVER = "SOCKS5 127.0.0.1:7890; PROXY 127.0.0.1:7890; DIRECT";
+var PROXY_SERVER = "SOCKS5 127.0.0.1:1080; DIRECT";
 var DIRECT_CONN = "DIRECT";
 
 function hasExactLabel(host, targetLabel) {

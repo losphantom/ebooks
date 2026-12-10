@@ -2,6 +2,18 @@
 // 1. 在这里快速添加或删除规则（每行一条字符串）
 // ==========================================
 var PROXY_PATTERNS = [
+  "cvws.icloud-content.com",
+  "cvws.icloud-content.com.cn",
+  "cws.icloud-content.com.cn",
+  "files.icloud.com",
+  "files.icloud.com.cn",
+  "gateway.icloud.com",
+  "gateway.icloud.com.cn",
+  "icloud.com",
+  "icq.icloud.com",
+  "share.icloud.com",
+  "www.icloud.com",
+  "www.icloud.com.cn",
   "aliyun*.*",
   "alipan*.*",
   "*.aliyun*.*",

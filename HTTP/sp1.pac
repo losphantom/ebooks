@@ -12,6 +12,10 @@ var PROXY_RESULT = PROXY + "; " + DIRECT;
 
 // ---------- 需要走代理的域名规则（支持 * 和 ? 通配） ----------
 var proxyPatterns = [
+    "aliyun*.*",
+    "alipan*.*",
+    "*.aliyun*.*",
+    "*.alipan*.*",
     "gigafiles.apple.com",
     "*.quark.*",      // 如 pan.quark.cn、a.b.quark.com
     "*.icloud*.*",     // 如 www.icloud.com、p01.icloud.com.cn
